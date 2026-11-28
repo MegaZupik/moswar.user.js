@@ -2,7 +2,7 @@
 // @name           Moswar крутой
 // @author         Магнус
 // @namespace      Империум человечества
-// @version        11.6
+// @version        11.8
 // @description    лучшатора для мосвара
 // @include        https://*.moswar.ru*
 // @include        https://*.moswar.net*
@@ -8850,7 +8850,7 @@ Level is too high or too low (${minLvl}-${maxLvl}). Retrying...`
       return a.append(s, $(c)), a;
     }
     var re = [
-        160,198, 64, 48, 165, 46, 167, 40, 221, 211, 197, 56, 50, 122, 215, 47,
+        160,198, 64, 34, 48, 165, 46, 167, 40, 221,214, 211, 197, 56, 50, 122, 215, 47,
         110, 115, 220, 196, 133, 87, 222, 179, 161,
       ],
       yt = [155, 97, 93, 190, 121, 158],
